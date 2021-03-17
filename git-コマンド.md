@@ -5,6 +5,6 @@ commitの修正(https://backlog.com/ja/git-tutorial/stepup/33/)
 ↓  
 修正  
 ↓  
-`git add .`
-`git commit --amend`
-`git rebase --continue`
+`git add .`  
+`git commit --amend`  
+`git rebase --continue`  
